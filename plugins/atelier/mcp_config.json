@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "atelier": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "--volume", "/var/run/docker.sock:/var/run/docker.sock", "ghcr.io/qoeop/trade-entry@sha256:1f14c854f6b531a80a8947f3fe9c1688ef6f4fb25f2c4ef1c4fc1981701f6d32"]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "releases": [
+    {
+      "version": "0.9.0",
+      "revision": "0f91368eeca820bd5fe51cd752aa6f4fe7fcb70a",
+      "line": "v0.9",
+      "TRADE_IDE_IMAGE": "ghcr.io/qoeop/trade-ide@sha256:d81452808f4b0faf41e2818d3ed068bb3bf7d8f2854aa17545fcee882a446ec6",
+      "TRADE_SERVICE_IMAGE": "ghcr.io/qoeop/trade-service@sha256:cac240de03d729791bb7d99090900fe4e445b5aa63a8c9f0e5a2334feac6ec92",
+      "TRADE_RUNTIME_IMAGE": "ghcr.io/qoeop/trade-runtime@sha256:7607f4fbfa5e5c14943518887544fdfb85d29064b5c46f8ecd751c0bc1464224",
+      "withdrawn": false
+    }
+  ]
+}
