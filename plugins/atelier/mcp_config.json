@@ -1,8 +1,9 @@
 {
   "mcpServers": {
-    "atelier": {
-      "command": "docker",
-      "args": ["run", "-i", "--rm", "--volume", "/var/run/docker.sock:/var/run/docker.sock", "ghcr.io/qoeop/trade-entry@sha256:1f14c854f6b531a80a8947f3fe9c1688ef6f4fb25f2c4ef1c4fc1981701f6d32"]
+    "research": {
+      "command": "/bin/sh",
+      "args": ["-c", "PATH=\"$PATH:$HOME/.docker/bin:/usr/local/bin:/opt/homebrew/bin:/Applications/Docker.app/Contents/Resources/bin\" exec docker \"$@\"",
+               "docker", "run", "-i", "--rm", "--volume", "/var/run/docker.sock:/var/run/docker.sock", "ghcr.io/qoeop/trade-entry@sha256:d78fc1fa1361a357f7d49b6754aa0d1b0bb2280bcff4b4d20f7ed70bf2ff592b"]
     }
   }
 }
