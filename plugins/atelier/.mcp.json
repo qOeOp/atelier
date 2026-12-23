@@ -3,7 +3,7 @@
     "research": {
       "command": "/bin/sh",
       "args": ["-c", "PATH=\"$PATH:$HOME/.docker/bin:/usr/local/bin:/opt/homebrew/bin:/Applications/Docker.app/Contents/Resources/bin\" exec docker \"$@\"",
-               "docker", "run", "-i", "--rm", "--volume", "${user_config.docker_socket}:/var/run/docker.sock", "ghcr.io/qoeop/trade-entry@sha256:04c25c918e143c16e8c687e46decba30dbd501879c71864cf07f3a753a960ee2"]
+               "docker", "run", "-i", "--rm", "--volume", "${user_config.docker_socket}:/var/run/docker.sock", "ghcr.io/qoeop/trade-entry@sha256:ab9be84f49f2e197fbe4780de394c22c157c8a63b058e39c0b73c5cfdeda4dc6"]
     }
   }
 }
