@@ -5,7 +5,7 @@ description: Starts Atelier, the strategy research product that runs in Docker. 
 
 # Atelier
 
-Atelier runs in Docker: this plugin starts a small entry container (`ghcr.io/qoeop/trade-entry@sha256:d78fc1fa1361a357f7d49b6754aa0d1b0bb2280bcff4b4d20f7ed70bf2ff592b`), which forwards to the research
+Atelier runs in Docker: this plugin starts a small entry container (`ghcr.io/qoeop/trade-entry@sha256:04c25c918e143c16e8c687e46decba30dbd501879c71864cf07f3a753a960ee2`), which forwards to the research
 services on this computer. Research skills and tools come from those services, through the `research` MCP server; this
 plugin holds only this skill.
 
@@ -16,9 +16,9 @@ plugin holds only this skill.
    `/Applications/Docker.app/Contents/Resources/bin`; use the one you find. Only without any client, help the user
    install Docker: Docker Desktop on macOS, Docker Engine (or Docker Desktop) on Linux; Windows is not supported.
    With a client but no server, ask the user to start Docker Desktop or the Docker service, then check again. Never install or start it yourself without their yes.
-2. **The entry image.** When the `research` tools are missing, run `docker image inspect ghcr.io/qoeop/trade-entry@sha256:d78fc1fa1361a357f7d49b6754aa0d1b0bb2280bcff4b4d20f7ed70bf2ff592b`. Without it, the
+2. **The entry image.** When the `research` tools are missing, run `docker image inspect ghcr.io/qoeop/trade-entry@sha256:04c25c918e143c16e8c687e46decba30dbd501879c71864cf07f3a753a960ee2`. Without it, the
    first download can take longer than the Agent waits for an MCP server to start: ask the user to run
-   `docker pull ghcr.io/qoeop/trade-entry@sha256:d78fc1fa1361a357f7d49b6754aa0d1b0bb2280bcff4b4d20f7ed70bf2ff592b` once, then restart the session (or run `/reload-plugins`).
+   `docker pull ghcr.io/qoeop/trade-entry@sha256:04c25c918e143c16e8c687e46decba30dbd501879c71864cf07f3a753a960ee2` once, then restart the session (or run `/reload-plugins`).
 3. **Status.** Call the `research` status tool before any other `research` tool and follow its answer; when it says
    research cannot run yet, tell the user what it names and what to do. Its `ide` is the address of the IDE, the
    user's pages (Paper, Research, History, Live, confirmations): give it to the user once. Each
@@ -32,4 +32,6 @@ plugin holds only this skill.
 
 ## Rules
 
-The standing rules come with the `research` server's instructions, which every client receives.
+The standing rules come with the `research` server's instructions, once it has started. Until then, as after: use
+Docker only for the checks and the pull above; never stop, remove or change Atelier's containers, volumes or data
+directory.

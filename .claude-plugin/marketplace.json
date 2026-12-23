@@ -7,7 +7,7 @@
       "name": "atelier",
       "source": "./plugins/atelier",
       "description": "Starts Atelier's entry container, which forwards to its research services in Docker.",
-      "version": "0.9.1"
+      "version": "0.9.2"
     }
   ]
 }
