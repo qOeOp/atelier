@@ -5,7 +5,7 @@ description: Starts Atelier, the strategy research product that runs in Docker. 
 
 # Atelier
 
-Atelier runs in Docker: this plugin starts a small entry container (`ghcr.io/qoeop/trade-entry@sha256:b8f7334f5a1b4e0515b16b58ddb10a881c43f2302c7a5237caf4bf983c484311`), which forwards to the research
+Atelier runs in Docker: this plugin starts a small entry container (`ghcr.io/qoeop/trade-entry@sha256:72f2ecf350043828c98cd1680186a26440c21731b959489f1c522cf70ef1b4dc`), which forwards to the research
 services on this computer. Research skills and tools come from those services, through the `research` MCP server; this
 plugin holds only this skill.
 
@@ -16,9 +16,9 @@ plugin holds only this skill.
    `/Applications/Docker.app/Contents/Resources/bin`; use the one you find. Only without any client, help the user
    install Docker: Docker Desktop on macOS, Docker Engine (or Docker Desktop) on Linux; Windows is not supported.
    With a client but no server, ask the user to start Docker Desktop or the Docker service, then check again. Never install or start it yourself without their yes.
-2. **The entry image.** When the `research` tools are missing, run `docker image inspect ghcr.io/qoeop/trade-entry@sha256:b8f7334f5a1b4e0515b16b58ddb10a881c43f2302c7a5237caf4bf983c484311`. Without it, the
+2. **The entry image.** When the `research` tools are missing, run `docker image inspect ghcr.io/qoeop/trade-entry@sha256:72f2ecf350043828c98cd1680186a26440c21731b959489f1c522cf70ef1b4dc`. Without it, the
    first download can take longer than the Agent waits for an MCP server to start: ask the user to run
-   `docker pull ghcr.io/qoeop/trade-entry@sha256:b8f7334f5a1b4e0515b16b58ddb10a881c43f2302c7a5237caf4bf983c484311` once, then restart the session (or run `/reload-plugins`).
+   `docker pull ghcr.io/qoeop/trade-entry@sha256:72f2ecf350043828c98cd1680186a26440c21731b959489f1c522cf70ef1b4dc` once, then restart the session (or run `/reload-plugins`).
 3. **Status.** Call the `research` status tool before any other `research` tool and follow its answer; when it says
    research cannot run yet, tell the user what it names and what to do. Its `ide` is the address of the IDE, the
    user's pages (Paper, Research, History, Live, confirmations): give it to the user once. Each
