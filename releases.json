@@ -53,6 +53,15 @@
       "TRADE_SERVICE_IMAGE": "ghcr.io/qoeop/trade-service@sha256:475a2c353f44fa87c597cfdcb99457d8ef89acf0b9a91d88db925a66bc813662",
       "TRADE_RUNTIME_IMAGE": "ghcr.io/qoeop/trade-runtime@sha256:53809a8a8a00d3b99e8abe8687227e53e3e297b8df8fa8ceac00b3b22746ebbe",
       "withdrawn": false
+    },
+    {
+      "version": "0.9.6",
+      "revision": "e761fa94742af3fbde65a669d33f43f8de44d32a",
+      "line": "v0.9",
+      "TRADE_IDE_IMAGE": "ghcr.io/qoeop/trade-ide@sha256:3f9e391657ce4c29497314df392654bb2f01ca46013c40e37f0cf6305b9020d0",
+      "TRADE_SERVICE_IMAGE": "ghcr.io/qoeop/trade-service@sha256:3783347cfbf9e93161f737c3a58095433929c349f155a5dec41c22eb16dab29e",
+      "TRADE_RUNTIME_IMAGE": "ghcr.io/qoeop/trade-runtime@sha256:b6301639123053eb5d686573b7dfab97b3cf5547ea729a46b3a8a73111b268de",
+      "withdrawn": false
     }
   ]
 }
