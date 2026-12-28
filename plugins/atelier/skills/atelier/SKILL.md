@@ -5,7 +5,7 @@ description: Starts Atelier, the strategy research product that runs in Docker. 
 
 # Atelier
 
-Atelier runs in Docker: this plugin starts a small entry container (`ghcr.io/qoeop/trade-entry@sha256:b0e246b390503f38df3b21ee1f7a33ea4e1b6bc68c9cd2f46ab8672b6eff4557`), which forwards to the research
+Atelier runs in Docker: this plugin starts a small entry container (`ghcr.io/qoeop/trade-entry@sha256:ebd5b20ae6a8a210ea0c01f12c70ae5542283e4dbe8ab8b7276ba8fb08a609bc`), which forwards to the research
 services on this computer. Research skills and tools come from those services, through the `research` MCP server; this
 plugin holds only this skill.
 
@@ -22,8 +22,8 @@ plugin holds only this skill.
    Not found: help the user install Docker (Docker Desktop on macOS, Docker Engine or Docker Desktop on Linux; Windows
    is not supported). A client but no server: ask the user to start Docker Desktop or the Docker service, then check
    again. Never install or start it yourself without their yes.
-3. **The entry image**, once Docker answers. Run `docker image inspect ghcr.io/qoeop/trade-entry@sha256:b0e246b390503f38df3b21ee1f7a33ea4e1b6bc68c9cd2f46ab8672b6eff4557`. Without it, the first download can take
-   longer than the Agent waits for an MCP server to start: ask the user to run `docker pull ghcr.io/qoeop/trade-entry@sha256:b0e246b390503f38df3b21ee1f7a33ea4e1b6bc68c9cd2f46ab8672b6eff4557` once. Then ask
+3. **The entry image**, once Docker answers. Run `docker image inspect ghcr.io/qoeop/trade-entry@sha256:ebd5b20ae6a8a210ea0c01f12c70ae5542283e4dbe8ab8b7276ba8fb08a609bc`. Without it, the first download can take
+   longer than the Agent waits for an MCP server to start: ask the user to run `docker pull ghcr.io/qoeop/trade-entry@sha256:ebd5b20ae6a8a210ea0c01f12c70ae5542283e4dbe8ab8b7276ba8fb08a609bc` once. Then ask
    for a session restart (or run `/reload-plugins`).
 4. **Research tools missing.** When the status tool reports `research: ready` but no research tools are listed
    beside it (an Agent that started while they were down and does not reread its tool list), ask the user to restart
